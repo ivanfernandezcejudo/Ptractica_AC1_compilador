@@ -1,0 +1,28 @@
+C:\Users\maria\Desktop\TEST\AC1_compilador\AC1_compilador\bin\Debug\net9.0\AC1_compilador.exe
+C:\Users\maria\Desktop\TEST\AC1_compilador\AC1_compilador\bin\Debug\net9.0\AC1_compilador.deps.json
+C:\Users\maria\Desktop\TEST\AC1_compilador\AC1_compilador\bin\Debug\net9.0\AC1_compilador.runtimeconfig.json
+C:\Users\maria\Desktop\TEST\AC1_compilador\AC1_compilador\bin\Debug\net9.0\AC1_compilador.dll
+C:\Users\maria\Desktop\TEST\AC1_compilador\AC1_compilador\bin\Debug\net9.0\AC1_compilador.pdb
+C:\Users\maria\Desktop\TEST\AC1_compilador\AC1_compilador\obj\Debug\net9.0\AC1_compilador.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maria\Desktop\TEST\AC1_compilador\AC1_compilador\obj\Debug\net9.0\AC1_compilador.AssemblyInfoInputs.cache
+C:\Users\maria\Desktop\TEST\AC1_compilador\AC1_compilador\obj\Debug\net9.0\AC1_compilador.AssemblyInfo.cs
+C:\Users\maria\Desktop\TEST\AC1_compilador\AC1_compilador\obj\Debug\net9.0\AC1_compilador.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\TEST\AC1_compilador\AC1_compilador\obj\Debug\net9.0\AC1_compilador.dll
+C:\Users\maria\Desktop\TEST\AC1_compilador\AC1_compilador\obj\Debug\net9.0\refint\AC1_compilador.dll
+C:\Users\maria\Desktop\TEST\AC1_compilador\AC1_compilador\obj\Debug\net9.0\AC1_compilador.pdb
+C:\Users\maria\Desktop\TEST\AC1_compilador\AC1_compilador\obj\Debug\net9.0\AC1_compilador.genruntimeconfig.cache
+C:\Users\maria\Desktop\TEST\AC1_compilador\AC1_compilador\obj\Debug\net9.0\ref\AC1_compilador.dll
+C:\Users\maria\Desktop\1r DAW\entorns de desenvolupament(M5)\UF1\AC1\AC1_compilador\bin\Debug\net9.0\AC1_compilador.exe
+C:\Users\maria\Desktop\1r DAW\entorns de desenvolupament(M5)\UF1\AC1\AC1_compilador\bin\Debug\net9.0\AC1_compilador.deps.json
+C:\Users\maria\Desktop\1r DAW\entorns de desenvolupament(M5)\UF1\AC1\AC1_compilador\bin\Debug\net9.0\AC1_compilador.runtimeconfig.json
+C:\Users\maria\Desktop\1r DAW\entorns de desenvolupament(M5)\UF1\AC1\AC1_compilador\bin\Debug\net9.0\AC1_compilador.dll
+C:\Users\maria\Desktop\1r DAW\entorns de desenvolupament(M5)\UF1\AC1\AC1_compilador\bin\Debug\net9.0\AC1_compilador.pdb
+C:\Users\maria\Desktop\1r DAW\entorns de desenvolupament(M5)\UF1\AC1\AC1_compilador\obj\Debug\net9.0\AC1_compilador.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maria\Desktop\1r DAW\entorns de desenvolupament(M5)\UF1\AC1\AC1_compilador\obj\Debug\net9.0\AC1_compilador.AssemblyInfoInputs.cache
+C:\Users\maria\Desktop\1r DAW\entorns de desenvolupament(M5)\UF1\AC1\AC1_compilador\obj\Debug\net9.0\AC1_compilador.AssemblyInfo.cs
+C:\Users\maria\Desktop\1r DAW\entorns de desenvolupament(M5)\UF1\AC1\AC1_compilador\obj\Debug\net9.0\AC1_compilador.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\1r DAW\entorns de desenvolupament(M5)\UF1\AC1\AC1_compilador\obj\Debug\net9.0\AC1_compilador.dll
+C:\Users\maria\Desktop\1r DAW\entorns de desenvolupament(M5)\UF1\AC1\AC1_compilador\obj\Debug\net9.0\refint\AC1_compilador.dll
+C:\Users\maria\Desktop\1r DAW\entorns de desenvolupament(M5)\UF1\AC1\AC1_compilador\obj\Debug\net9.0\AC1_compilador.pdb
+C:\Users\maria\Desktop\1r DAW\entorns de desenvolupament(M5)\UF1\AC1\AC1_compilador\obj\Debug\net9.0\AC1_compilador.genruntimeconfig.cache
+C:\Users\maria\Desktop\1r DAW\entorns de desenvolupament(M5)\UF1\AC1\AC1_compilador\obj\Debug\net9.0\ref\AC1_compilador.dll
